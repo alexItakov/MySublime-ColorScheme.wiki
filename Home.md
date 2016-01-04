@@ -18,7 +18,8 @@ Scheme with some marine abstract.
 
 ##IcebergNight 
 
-Similar to the previous but slightly different color. There is in someone color-tonality and contain minimum contrast.   //_Похожа на предыдущую но немного другие цвета. Но все в одной тональности минимум контраста._
+Similar to the previous but slightly different color. There is in someone color-tonality and contain minimum contrast.
+//_Похожа на предыдущую но немного другие цвета. Но все в одной тональности минимум контраста._
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/IceBergNight.png)
 
 
