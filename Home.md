@@ -7,7 +7,12 @@ During the time of transmittal favorite editor, more I wanted to make it more co
 (В ходе долгого времени препровождения за любимым редактором, все больше хотелось сделать его более удобным, уютным практичным. В итоге, пытаясь добиться наибольшего эффекта я cоздал эти схемы.
 Они подходят для продолжительной работы, особенно вечером, ночью. При это м мягко действуют на глаза заботясь о них даже в темноте.)
 
+
+***
+
+
 ##Sineva 
+
 Scheme with some marine abstract.(Расцветка с некоторыми морскими мотивами) 
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Sineva.png)
 
