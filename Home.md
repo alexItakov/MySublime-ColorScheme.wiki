@@ -13,9 +13,24 @@ During the time of transmittal favorite editor, more I wanted to make it more co
 
 ##Sineva 
 
-Scheme with some marine abstract.(Расцветка с некоторыми морскими мотивами) 
+Scheme with some marine abstract.   //Расцветка с некоторыми морскими мотивами 
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Sineva.png)
 
+
+##IcebergNight 
+
+Similar to the previous but slightly different color. There is in someone color-tonality and contain minimum contrast.   //Похожа на предыдущую но немного другие цвета. Но все в одной тональности минимум контраста.
+![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/IceBergNight.png)
+
+
+##Uranium 
+
+Bright and contrast, but also a thematically colors. Not like a rainbow   //Светлая и контрастная, но так же в одном тематичном цветовом исполнении. Не как радуга 
+![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Uranium.png)
+
+
+
+***
 
 
 
