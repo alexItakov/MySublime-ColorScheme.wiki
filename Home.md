@@ -1,0 +1,11 @@
+# Welcome to the MySublime-ColorScheme wiki!
+
+During the time of transmittal favorite editor, more I wanted to make it more convenient, comfortable practical. As a result, trying to achieve the greatest effect I oszdal these schemes. They are suitable for continuous operation, especially in the evening, at night. When this function is mildly deysvtuyut eyes slaughter them in the dark. 
+(В ходе долгого времени препровождения за любимым редактором, все больше хотелось сделать его более удобным, уютным практичным. В итоге, пытаясь добиться наибольшего эффекта я cоздал эти схемы.
+Они подходят для продолжительной работы, особенно вечером, ночью. При это м мягко действуют на глаза заботясь о них даже в темноте.)
+
+
+
+
+
+
