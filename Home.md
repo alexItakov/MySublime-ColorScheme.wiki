@@ -32,8 +32,6 @@ Bright and contrast, but also a thematically colors. Not like a rainbow
 
 
 
-
-![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/baracktocat.jpg)
 [DownloadThemes / ЗагрузитьТемы](/alexItakov/MySublime-ColorScheme/archive/master.zip)
 ***
 
