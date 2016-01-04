@@ -11,7 +11,6 @@ During the time of transmittal favorite editor, more I wanted to make it more co
 
 
 ##Sineva 
-
 Scheme with some marine abstract.   //Расцветка с некоторыми морскими мотивами 
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Sineva.png)
 
@@ -28,7 +27,7 @@ Bright and contrast, but also a thematically colors. Not like a rainbow   //Св
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Uranium.png)
 
 
-
+[DownloadThemes / ЗагрузитьТемы](/alexItakov/MySublime-ColorScheme/archive/master.zip)
 ***
 
 
