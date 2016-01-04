@@ -12,7 +12,7 @@ _Они подходят для продолжительной работы, о�
 
 ##Sineva 
 Scheme with some marine abstract.   
-//_Расцветка с некоторыми морскими мотивами _
+//_Расцветка с некоторыми морскими мотивами_
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Sineva.png)
 
 
@@ -25,7 +25,7 @@ Similar to the previous but slightly different color. There is in someone color-
 ##Uranium 
 
 Bright and contrast, but also a thematically colors. Not like a rainbow  
-//_Светлая и контрастная, но так же в одном тематичном цветовом исполнении. Не как радуга _
+//_Светлая и контрастная, но так же в одном тематичном цветовом исполнении. Не как радуга._
 ![](https://github.com/alexItakov/MySublime-ColorScheme/blob/master/Uranium.png)
 
 
