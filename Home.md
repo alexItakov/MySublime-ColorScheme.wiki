@@ -1,3 +1,5 @@
+
+***
 # Welcome to the MySublime-ColorScheme wiki!
 
 During the time of transmittal favorite editor, more I wanted to make it more convenient, comfortable practical. As a result, trying to achieve the greatest effect I oszdal these schemes. They are suitable for continuous operation, especially in the evening, at night. When this function is mildly deysvtuyut eyes slaughter them in the dark. 
